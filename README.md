@@ -30,3 +30,6 @@ Project-website-Toko-Parfume/
     ├── souvenir_1.jfif
     ├── hampers_1.jfif
     └── souvenir_2.jpg
+```markdown
+     ![Preview Website RAJA AROMA](asset/landing_page1.PNG)
+     ```
