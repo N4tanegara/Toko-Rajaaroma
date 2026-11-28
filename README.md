@@ -16,7 +16,7 @@ Website *landing page* elegan untuk brand parfum **RAJA AROMA**, dirancang denga
 * **Lucide Icons & Google Fonts** — Ikon antarmuka dan tipografi *Cormorant Garamond* serta *Plus Jakarta Sans*.
 
  Struktur Folder Proyek
-''' Project-website-Toko-Parfume/
+```Project-website-Toko-Parfume/
 ├── index.html
 ├── style.css
 ├── script.js
@@ -29,7 +29,7 @@ Website *landing page* elegan untuk brand parfum **RAJA AROMA**, dirancang denga
     ├── souvenir_1.jfif
     ├── hampers_1.jfif
     └── souvenir_2.jpg
-'''
+```
 
-markdown ![Preview Website RAJA AROMA](asset/landing_page1.PNG)
+ ![Preview Website RAJA AROMA](asset/landing_page1.PNG)
      
